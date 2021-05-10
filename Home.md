@@ -8,7 +8,7 @@ tierpsy-tools python is a repo that contain the tierpsytools package, which can 
 This module contains functions that help in the compilation of metadata from experiments performed in the multi-camera rig (_hydra_).
 
 ## phenix
-This module contains function that help in the compulation of metadata from experiments performed in the single-camera rig (_phenix_) and generaly dated before 2018. The characteristic of these experiments is that a part or all of the metadata were written in the filename of the recorded videos and there were no digital experimental records containing this information.
+This module contains function that help in the compilation of metadata from experiments performed in the single-camera rig (_phenix_) and generaly dated before 2018. The characteristic of these experiments is that a part or all of the metadata were written in the filename of the recorded videos and there were no digital experimental records containing this information. It also contains function for th eprocessing of videos recorded in phenix.
 
 ## read_data
 This module contains functions that help read quantitative phenotyping data (mainly tierpsy features) and the corresponding experimental metadata and format them in the format used by the downstream modules: two dataframes with matching index, one containing features and one containing metadata information.
