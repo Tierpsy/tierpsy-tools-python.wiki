@@ -1,6 +1,6 @@
 Welcome to the tierpsy-tools-python wiki!
 
-tierpsy-tools python is a repo that contain the tierpsytools package, which can be installed using the instruction in the README.md.
+tierpsy-tools python is a repo that contains the tierpsytools package, which can be installed using the instruction in the README.md.
 
 # Main modules in tierpsytools
 
