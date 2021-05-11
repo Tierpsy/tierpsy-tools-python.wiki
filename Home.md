@@ -2,7 +2,7 @@ Welcome to the tierpsy-tools-python wiki!
 
 tierpsy-tools python is a repo that contain the tierpsytools package, which can be installed using the instruction in the README.md.
 
-# Main Modules in tierpsytools
+# Main modules in tierpsytools
 
 ## hydra
 This module contains functions that help in the compilation of metadata from experiments performed in the multi-camera rig (_hydra_).
