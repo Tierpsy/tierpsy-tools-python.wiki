@@ -11,5 +11,8 @@ Functions available to the user:
 * plot_well_trajectories
 * plot_multiwell_trajectories
 
+## plot_PCA_decomposition
+Function to do PCA and plot the decomposition in 2D or 3D with the option of coloring the points by group.
+
 ## plot_plate_trajectories_with_raw_video_background
 [...]
