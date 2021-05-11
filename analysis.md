@@ -24,11 +24,33 @@ Functions available to the user:
 ## fingerprints
 
 ## clustering_tools
+Functions for clustering analysis. At the moment, contains functions that estimate the cluster purity for different distances of hierarchical clustering.
+
+Functions available to the user:
+* purity_score
+* hierarchical_purity
 
 ## classification_tools
+Functions for classification analysis. At the moment, it includes mainly wrapper functions for cross-validation. Similar CV wrappers exist in sklearn. The ones developed here:
+* allow easier scaling (without using pipeline)
+* can use custom splitters for grouped data and custom scorers
+* have customized output that are convenient for the analysis of the drug screenings (for example in majority vote functions).
+
+Fucntions available to the user:
+* cv_predict
+* cv_predict_single
+* cv_score
+* get_fscore
+* rearrange_confusion_matrix
 
 ## cv_splitters
+Customized splitter classes for training and tuning of machine learning models. They are based on the structure of the splitter classes in sklearn, inheriting fomr the base sklearn splitters.
 
-## model_and_feature_selection
+Class StratifiedGroupKFold
 
 ## scorers
+Custom scorer classes for machine learning algorithms. At the moment, a scorer for classification tasks is implemented. The scorer can estimate different types of performance metrics, including metrics after majority vote.
+
+Class ClassifScorer - methods available to the user:
+* score
+* score_maj
