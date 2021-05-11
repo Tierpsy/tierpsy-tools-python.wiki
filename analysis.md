@@ -1,19 +1,20 @@
 This module contains all the core functions/classes that can help in the analysis of data that come from quantitative phenotyping experiments. This includes exploratory analysis of the data, statistical comparisons and inference tasks such as classification and clustering.
 
-# significant_features
+# Contents
+## significant_features
 
-# statistical_tests
+## statistical_tests
 
-# decomposition
+## decomposition
 
-# fingerprints
+## fingerprints
 
-# clustering_tools
+## clustering_tools
 
-# classification_tools
+## classification_tools
 
-# cv_splitters
+## cv_splitters
 
-# model_and_feature_selection
+## model_and_feature_selection
 
-# scorers
+## scorers
