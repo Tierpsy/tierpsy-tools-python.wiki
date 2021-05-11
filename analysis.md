@@ -22,6 +22,7 @@ Functions available to the user:
 * bootstrapped_ci
 
 ## fingerprints
+Classes used to estimate tierpsy fingerprints, a way to summarize information from the multidimensional feature space and plot it in an interpretable way.
 
 ## clustering_tools
 Functions for clustering analysis. At the moment, contains functions that estimate the cluster purity for different distances of hierarchical clustering.
